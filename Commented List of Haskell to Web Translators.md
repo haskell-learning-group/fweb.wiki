@@ -1,12 +1,17 @@
 Commented List of Haskell to Web Translators
 ============================================
 
-* :Fay
-  ; Cannot into typeclesses.
+Fay
+---
 
-* :PureScript
-  ;Is not quite Haskell but the closest it gets to Haskell if approached from the far reaches of
-  JS.
+Cannot into typeclesses.
 
-* :react-haskell
-  ;Algebraic construction of React DOM elements.
+PureScript
+----------
+
+Is not quite Haskell but the closest it gets to Haskell if approached from the far reaches of JS.
+
+react-haskell
+-------------
+
+Algebraic construction of React DOM elements.
